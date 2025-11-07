@@ -1,0 +1,52 @@
+2025-11-07 19:31:23,766 [INFO] ============================================================
+2025-11-07 19:31:23,766 [INFO] AutoVerifyMD Orchestrator Starting
+2025-11-07 19:31:23,766 [INFO] ============================================================
+2025-11-07 19:31:23,767 [INFO] Logging to: D:\Web Dev 2025\AutoVerifyMD\AutoVerifyMD\logs\orchestrator.log
+2025-11-07 19:31:23,767 [INFO] API available at: http://0.0.0.0:8501
+2025-11-07 19:31:23,767 [INFO] Endpoints:
+2025-11-07 19:31:23,767 [INFO]   GET  /health              - Health check
+2025-11-07 19:31:23,768 [INFO]   GET  /status              - System status
+2025-11-07 19:31:23,768 [INFO]   POST /trigger/orchestrate - Run full cycle
+2025-11-07 19:31:23,768 [INFO]   POST /trigger/validate    - Run validation only
+2025-11-07 19:31:23,769 [INFO]   POST /trigger/report      - Generate report only
+2025-11-07 19:31:23,769 [INFO] ============================================================
+2025-11-07 19:45:42,902 [INFO] ============================================================
+2025-11-07 19:45:42,905 [INFO] AutoVerifyMD Orchestrator Starting
+2025-11-07 19:45:42,905 [INFO] ============================================================
+2025-11-07 19:45:42,906 [INFO] Logging to: d:\Web Dev 2025\AutoVerifyMD\AutoVerifyMD\logs\orchestrator.log
+2025-11-07 19:45:42,906 [INFO] API available at: http://0.0.0.0:8501
+2025-11-07 19:45:42,906 [INFO] Endpoints:
+2025-11-07 19:45:42,907 [INFO]   GET  /health              - Health check
+2025-11-07 19:45:42,907 [INFO]   GET  /status              - System status
+2025-11-07 19:45:42,907 [INFO]   POST /trigger/orchestrate - Run full cycle
+2025-11-07 19:45:42,908 [INFO]   POST /trigger/validate    - Run validation only
+2025-11-07 19:45:42,908 [INFO]   POST /trigger/report      - Generate report only
+2025-11-07 19:45:42,908 [INFO] ============================================================
+2025-11-07 19:59:12,048 [INFO] ============================================================
+2025-11-07 19:59:12,049 [INFO] AutoVerifyMD Orchestrator Starting
+2025-11-07 19:59:12,049 [INFO] ============================================================
+2025-11-07 19:59:12,049 [INFO] Logging to: d:\Web Dev 2025\AutoVerifyMD\AutoVerifyMD\logs\orchestrator.log
+2025-11-07 19:59:12,050 [INFO] API available at: http://0.0.0.0:8501
+2025-11-07 19:59:12,050 [INFO] Endpoints:
+2025-11-07 19:59:12,050 [INFO]   GET  /health              - Health check
+2025-11-07 19:59:12,050 [INFO]   GET  /status              - System status
+2025-11-07 19:59:12,051 [INFO]   POST /trigger/orchestrate - Run full cycle
+2025-11-07 19:59:12,051 [INFO]   POST /trigger/validate    - Run validation only
+2025-11-07 19:59:12,051 [INFO]   POST /trigger/report      - Generate report only
+2025-11-07 19:59:12,051 [INFO] ============================================================
+2025-11-07 19:59:25,510 [INFO] Manual orchestration triggered
+2025-11-07 19:59:25,512 [INFO] Starting Data Validation cycle...
+2025-11-07 19:59:26,606 [INFO] Starting QA Reporting...
+2025-11-07 19:59:30,268 [INFO] Orchestration cycle complete!
+2025-11-07 20:03:16,700 [INFO] ============================================================
+2025-11-07 20:03:16,701 [INFO] AutoVerifyMD Orchestrator Starting
+2025-11-07 20:03:16,702 [INFO] ============================================================
+2025-11-07 20:03:16,703 [INFO] Logging to: d:\Web Dev 2025\AutoVerifyMD\AutoVerifyMD\logs\orchestrator.log
+2025-11-07 20:03:16,703 [INFO] API available at: http://0.0.0.0:8501
+2025-11-07 20:03:16,703 [INFO] Endpoints:
+2025-11-07 20:03:16,704 [INFO]   GET  /health              - Health check
+2025-11-07 20:03:16,704 [INFO]   GET  /status              - System status
+2025-11-07 20:03:16,705 [INFO]   POST /trigger/orchestrate - Run full cycle
+2025-11-07 20:03:16,705 [INFO]   POST /trigger/validate    - Run validation only
+2025-11-07 20:03:16,706 [INFO]   POST /trigger/report      - Generate report only
+2025-11-07 20:03:16,706 [INFO] ============================================================

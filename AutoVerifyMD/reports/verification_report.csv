@@ -1,0 +1,251 @@
+Name,License_ID,Email_Status,Phone_Status,Hospital_Status,Specialty_Status,Verified
+Dr. Emily Chen,1234567890,True,True,True,True,True
+Dr. David Rodriguez,0987654321,True,True,True,True,True
+Dr. Sarah Miller,1122334455,True,True,True,True,True
+Dr. Michael Brown,6677889900,True,True,True,True,True
+Dr. Jessica Garcia,0099887766,True,True,True,True,True
+Dr. Robert Wilson,5432109876,True,True,True,True,True
+Dr. Laura King,2345678901,True,True,True,True,True
+Dr. Thomas Lee,3456789012,True,True,True,True,True
+Dr. Maria Hernandez,4567890123,True,True,True,True,True
+Dr. Daniel Clark,5678901234,True,True,True,True,True
+Dr. Ashley Lopez,6789012345,True,True,True,False,False
+Dr. Kevin Baker,7890123456,True,True,True,True,True
+Dr. Nicole Perez,8901234567,True,True,True,True,True
+Dr. James Taylor,9012345678,True,True,True,True,True
+Dr. Olivia Scott,0123456789,True,True,True,False,False
+Dr. Ethan Wright,1098765432,True,True,True,False,False
+Dr. Sofia Adams,2109876543,True,True,True,False,False
+Dr. Benjamin Hill,3210987654,True,True,True,False,False
+Dr. Chloe Green,4321098765,True,True,True,False,False
+Dr. Victor Chang,5432109876,True,True,True,True,True
+Dr. Grace Kim,6543210987,True,True,True,True,True
+Dr. Henry Jones,7654321098,True,True,True,True,True
+Dr. Natalie Cruz,8765432109,True,True,True,True,True
+Dr. Andrew White,9876543210,True,True,True,True,True
+Dr. Maya Singh,1029384756,True,True,True,True,True
+Dr. Peter Bell,2138475609,True,True,True,True,True
+Dr. Zoe Martin,3247560918,True,True,True,True,True
+Dr. Evan Ross,4356091827,True,True,True,True,True
+Dr. Ruby Wong,5460918273,True,True,True,True,True
+Dr. Felix Green,6579182734,True,True,True,False,False
+Dr. Hannah Lewis,7681827345,True,True,True,True,True
+Dr. Ian Perez,8792734561,True,True,True,True,True
+Dr. Kelly Fox,9803456172,True,True,True,True,True
+Dr. Leo Chen,1924561728,True,True,True,False,False
+Dr. Mia Hunt,2035617289,True,True,True,False,False
+Dr. Noah Bell,3146172890,True,True,True,False,False
+Dr. Chloe Diaz,4257289013,True,True,True,False,False
+Dr. Sam Patel,5368901324,True,True,True,False,False
+Dr. Amy Johnson,6479013245,True,True,True,True,True
+Dr. Ben Carter,7580132456,True,True,True,True,True
+Dr. Gina Hall,8691324567,True,True,True,True,True
+Dr. Kyle Baker,9702456789,True,True,True,True,True
+Dr. Leah Fox,1813567890,True,True,True,True,True
+Dr. Mark Chen,2924678901,True,True,True,True,True
+Dr. Nora Davis,3035789012,True,True,True,True,True
+Dr. Owen King,4146890123,True,True,True,True,True
+Dr. Pam Scott,5257901234,True,True,True,True,True
+Dr. Quinn Lee,6368012345,True,True,True,True,True
+Dr. Ryan Miller,7479123456,True,True,True,False,False
+Dr. Tara White,8580234567,True,True,True,True,True
+Dalton Myers,8820822874,True,False,True,True,False
+Patricia Peterson,8531437517,True,True,True,True,True
+Judy Johnson,7266430670,True,False,True,True,False
+Rachel Hall,6993805719,True,False,True,True,False
+Jennifer Chavez,9053423198,True,False,False,True,False
+Belinda Moore,5982388401,True,False,False,True,False
+Jamie Clark,6201054760,True,True,False,True,False
+Eugene Sosa,5914120707,True,True,False,True,False
+Jeremy Wu,9099555447,True,False,False,True,False
+Ryan Rivera,7338084780,True,False,False,True,False
+Michael Jones,5770054179,True,False,False,True,False
+Kelli Bender,3182447826,True,False,False,False,False
+Amy Williams,1323816848,True,True,False,True,False
+Denise Alvarado,9746685334,True,False,False,True,False
+Melissa Robinson,1032721916,True,False,False,True,False
+Lisa Jones,6803802096,True,False,False,False,False
+Craig Powell,5083596747,True,False,False,True,False
+Jamie Hawkins,2450939121,True,True,False,True,False
+Gordon Garcia,0177183119,True,False,False,True,False
+Adrian Hensley,6885874640,True,False,False,True,False
+Louis Williams,9487297407,True,True,False,False,False
+Aaron Leblanc,0925521301,True,False,False,True,False
+Kelli Brewer,7703605327,True,False,False,True,False
+Jerry Chang,6451031748,True,False,False,True,False
+Charles Carroll,5316095363,True,True,False,True,False
+Vanessa Price,7112061774,True,False,False,False,False
+Samantha Wilson,9128162075,True,False,False,True,False
+Mr. Gregory Novak,0931942768,True,False,False,True,False
+Allison Burton,1410880378,True,False,False,True,False
+Audrey Cooper,6428131879,True,False,False,True,False
+Jessica Morgan,8750041362,True,False,False,True,False
+Kelly Bradshaw,2179889011,True,False,False,True,False
+Andrew Lee,9224653767,True,False,False,False,False
+Dominic Morales,4405734664,True,False,False,False,False
+Alex Scott,1832164255,True,False,False,True,False
+Tamara Brown,2529402145,True,False,False,True,False
+Meagan Avila,5409710360,True,False,False,True,False
+Mary Malone,8967762264,True,False,False,True,False
+Thomas Flores,9976258115,True,False,False,False,False
+Jason Burnett,5090091611,True,False,False,True,False
+Martin Shepherd,9427076850,True,False,False,True,False
+Thomas Blankenship,2630027005,True,False,False,True,False
+Toni Davis,6444066746,True,False,False,False,False
+Sarah Hardin,4056775612,True,False,False,True,False
+Brandon Hamilton,0679234968,True,False,False,True,False
+Jennifer Garcia,0960730922,True,False,False,True,False
+Crystal Lee,2103621147,True,False,False,True,False
+John Hamilton,3354197148,True,False,False,True,False
+Eric Vang,4645804564,True,False,False,True,False
+Claudia Johnson,7571986058,True,False,False,False,False
+Taylor Taylor,7785144750,True,False,False,True,False
+Aaron Taylor,5282519627,True,False,False,True,False
+Pamela Boyd,2374274857,True,False,False,True,False
+Danielle Mccullough,2111220751,True,False,False,True,False
+Cheryl Vasquez,9997377081,True,False,False,False,False
+Casey Jacobs,2286156247,True,False,False,False,False
+Jerry Serrano,5231328555,True,False,False,True,False
+Melissa Cooper,0385432988,True,False,False,False,False
+Raymond Lambert,3600587088,True,False,False,True,False
+Connor Reid,6663588905,True,False,False,False,False
+Chad Dougherty,4501822032,True,False,False,False,False
+Courtney Moore,3517660960,True,False,False,False,False
+Christina Burgess,7418294292,True,False,False,False,False
+Albert Delacruz,0607596706,True,False,False,True,False
+Laura Miranda,7233636368,True,False,False,True,False
+Matthew Crosby,5351939777,True,False,False,False,False
+Frederick Anderson,1746756041,True,False,False,True,False
+Alan Carlson,7007512480,True,True,False,True,False
+Jeanne Murphy,2331060956,True,False,False,False,False
+James Carlson,4646727348,True,False,False,True,False
+Andrew Richards,6662851052,True,False,False,False,False
+Julia Alexander,9629899826,True,False,False,False,False
+David Cox,0856733215,True,False,False,True,False
+Kari Hines,3926058991,True,False,False,True,False
+Christina Mcmillan,2164840951,True,False,False,False,False
+Mark Hopkins,6037557620,True,False,False,False,False
+Amber Shelton,2160912796,True,False,False,True,False
+Bradley Mckinney,4959030349,True,False,False,True,False
+Anthony Ellison,0610820687,True,False,False,False,False
+David Martinez,8159571537,True,False,False,True,False
+Eric Acosta,7328298248,True,False,False,True,False
+Rebecca Stevenson,3342813058,True,False,False,True,False
+Kyle Schmidt,7667028449,True,False,False,False,False
+Deanna Bishop,7528064970,True,False,False,True,False
+Sarah Hale,4449009089,True,True,False,False,False
+Melissa Miller,1069887399,True,True,False,True,False
+Brittney Benitez,1127879255,True,True,False,True,False
+Mark Johnson,9833996451,True,True,False,True,False
+Michael Collier,3074602381,True,False,False,False,False
+John Castillo,0741301988,True,False,False,False,False
+Kimberly Williams,0544836082,True,False,False,True,False
+Danielle Jackson,6119704786,True,False,False,True,False
+Timothy Barnes,0029129153,True,False,False,True,False
+Elaine Schmidt,2153034050,True,False,False,True,False
+Sheila Schneider,3779563636,True,False,False,True,False
+Kevin Kelly,3783396352,True,False,False,True,False
+Jesse Palmer,3956033358,True,False,False,True,False
+William Butler,3021882572,True,False,False,False,False
+Spencer Forbes,3297192917,True,False,False,True,False
+Kyle Reese,6118165947,True,False,False,False,False
+Erik Smith,0141897560,True,False,False,True,False
+Larry Stanley,1733128775,True,False,False,False,False
+Alicia Davila,7382045656,True,False,False,True,False
+John Farrell,0087116292,True,False,False,False,False
+Kristin Ward,0470071216,True,False,False,True,False
+Gregory Robinson,1408411939,True,False,False,False,False
+Charles Boyd,5201368959,True,False,False,True,False
+Timothy Garcia,3398708093,True,False,False,True,False
+Deborah Chandler,1242429178,True,False,False,False,False
+Gregory Haynes,7770956456,True,False,False,True,False
+Elizabeth Roberts,0517692809,True,False,False,True,False
+Casey Stewart,6852012861,True,False,False,False,False
+David Pierce,8331532868,True,False,False,True,False
+Christopher Brooks,2928773728,True,False,False,False,False
+Andrew Stephens,0105928274,True,False,False,True,False
+Gabriel Holmes,3999918840,True,False,False,True,False
+Frank Smith,6452235400,True,True,False,True,False
+Hailey Torres,0441126174,True,False,False,True,False
+Derek Parker,0629956674,True,False,False,True,False
+Larry Bailey,1853212794,True,False,False,True,False
+Carl Mccoy,8095450479,True,True,False,True,False
+Shawna Jones,0009296469,True,False,False,False,False
+Michael Roberts,2652022490,True,False,False,True,False
+Robert Jensen,4294849354,True,False,False,True,False
+Jesse Clark,0847261911,True,False,False,True,False
+Mallory White,2677440283,True,False,False,True,False
+James Long DVM,5291828122,True,False,False,False,False
+Lori Mccullough,8072575551,True,False,False,False,False
+Michael Lee,2450816996,True,False,False,True,False
+Elijah May,1407532583,True,False,False,True,False
+Matthew Christensen,3452479792,True,False,False,False,False
+Stephanie Brown,4060668815,True,False,False,True,False
+Dylan Flores,3287082159,True,False,False,True,False
+Margaret Bennett,2273087890,True,False,False,True,False
+Anthony Morris,7469448056,True,False,False,False,False
+Jason Walsh,1115784370,True,False,False,True,False
+Jeremy Green,1656591916,True,False,False,False,False
+Nina Ayala,1395653375,True,False,False,True,False
+James Moore,7130511806,True,False,False,True,False
+Charles Sanchez,3910128945,True,False,False,True,False
+Kevin Chase,8347600711,True,False,False,True,False
+Julie Hopkins,4144299079,True,False,False,True,False
+Ashley Smith,6324557618,True,False,False,True,False
+Briana Gibson,5168958432,True,False,False,True,False
+Mrs. Janet Walker,1357904426,True,True,False,True,False
+Lauren Matthews,1859977004,True,True,False,False,False
+Keith Rojas,8142573026,True,False,False,True,False
+Kevin Orozco,2729366052,True,False,False,True,False
+Michael Avila,4270449286,True,False,False,False,False
+Robert Norris,7374842007,True,False,False,False,False
+Katrina Baker,1719156641,True,False,False,True,False
+Robert Zuniga,1534746172,True,False,False,True,False
+Sarah Cisneros,5266592102,True,False,False,False,False
+Sabrina Dennis,3700260183,True,False,False,False,False
+Amanda Miller,2622173878,True,False,False,True,False
+Lawrence Freeman,9287101869,True,False,False,False,False
+Gregory Green,5243698943,True,False,False,False,False
+Crystal Hopkins,8991937500,True,False,False,True,False
+John Patterson,0076529451,True,False,False,True,False
+Hannah Steele,7799250191,True,False,False,True,False
+Vanessa Mccarty,8086720276,True,False,False,True,False
+Kelly Wilkerson,4861461726,True,False,False,True,False
+Shannon Gates,0642434010,True,False,False,True,False
+Rachel Price,9126599126,True,False,False,True,False
+Kevin Le,6114360795,True,False,False,True,False
+Mark English,7379351494,True,False,False,True,False
+James Scott PhD,1762998929,True,False,False,True,False
+Andrew Copeland,9660436621,True,False,False,True,False
+Justin Hernandez,9052466611,True,False,False,False,False
+Kevin Turner,4437240033,True,False,False,False,False
+Trevor Golden,8837788453,True,False,False,True,False
+Gwendolyn Jones,0910344640,True,True,False,False,False
+Vanessa Brady,2398571784,True,False,False,True,False
+Emily Manning,6812231892,True,False,False,False,False
+Michelle Duncan,6499781575,True,False,False,True,False
+Amy Andersen,0367537238,True,False,False,True,False
+Andrea Johnson,5730329857,True,False,False,True,False
+Mariah Robertson,0077461528,True,False,False,False,False
+Mary Hansen,8762268559,True,False,False,True,False
+Zachary Harris,5553437081,True,False,False,False,False
+Brooke Hanson,8103375935,True,False,False,True,False
+John Robinson,7773146501,True,True,False,True,False
+Robert Stewart,8455231054,True,False,False,True,False
+Erica Olson,9017735004,True,False,False,True,False
+Charles Ross,1070312761,True,False,False,True,False
+Melissa Woodward,6980526835,True,False,False,True,False
+Tiffany Jones,9196838303,True,False,False,True,False
+John Owens,0046194333,True,False,False,True,False
+Brian Hamilton,9212140023,True,True,False,False,False
+Wendy Charles,8856794078,True,False,False,True,False
+Jill Williams,0941469071,True,False,False,True,False
+Robin Ellison,5476254861,True,False,False,True,False
+Christopher Richard,6680745055,True,False,False,True,False
+Zachary Meza,1442431266,True,False,False,True,False
+John Armstrong,2059278483,True,False,False,True,False
+Amanda Harrington,4009671120,True,False,False,True,False
+Ronald Crosby,2940931355,True,False,False,True,False
+Derrick Scott,6750970231,True,False,False,True,False
+Nicole Jones,8471401140,True,False,False,True,False
+Jamie Kent,5865334518,True,False,False,False,False

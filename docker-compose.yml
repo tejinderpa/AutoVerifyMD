@@ -1,0 +1,40 @@
+version: '3.8'
+
+services:
+  autoverifymd:
+    build: .
+    container_name: autoverifymd
+    ports:
+      - "8501:8501"
+    environment:
+      - GOOGLE_API_KEY=${GOOGLE_API_KEY:-}
+      - LOG_LEVEL=INFO
+    volumes:
+      - ./logs:/app/logs
+      - ./AutoVerifyMD/data:/app/AutoVerifyMD/data
+      - ./AutoVerifyMD/reports:/app/AutoVerifyMD/reports
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8501/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+    networks:
+      - autoverify-net
+
+  # Optional: SQLite browser (for demo/debugging)
+  # sqlitebrowser:
+  #   image: coleifer/sqlite-web
+  #   container_name: sqlite-web
+  #   ports:
+  #     - "8080:8080"
+  #   volumes:
+  #     - ./AutoVerifyMD/data:/data
+  #   command: -db /data/providers.db
+  #   networks:
+  #     - autoverify-net
+
+networks:
+  autoverify-net:
+    driver: bridge

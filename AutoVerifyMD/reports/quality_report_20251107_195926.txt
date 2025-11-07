@@ -1,0 +1,8 @@
+=== PROVIDER VALIDATION QUALITY REPORT ===
+
+Total Records Validated: 4
+Auto-Validated: 1
+Under Review: 3
+Average Confidence Score: 0.625
+Address Verification %: 50.0
+Phone Verification %: 25.0

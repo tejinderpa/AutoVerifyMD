@@ -1,0 +1,13 @@
+pandas
+faker
+requests
+beautifulsoup4
+googlemaps
+streamlit
+reportlab
+matplotlib
+seaborn
+fastapi
+uvicorn
+schedule
+pyyaml
